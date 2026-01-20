@@ -1,0 +1,24 @@
+{
+  "name": "elite-hackers-chat",
+  "version": "1.0.0",
+  "description": "Real-time chat application with admin panel for Elite Hackers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "serve": "node static-server.js"
+  },
+  "keywords": [
+    "websocket",
+    "chat",
+    "realtime"
+  ],
+  "author": "Elite Hackers",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.14.2"
+  }
+}
